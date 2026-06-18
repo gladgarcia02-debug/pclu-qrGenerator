@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QR Code Generator
 
 A full-stack QR code generator built with **Node.js**, **Express.js**, and **EJS**, following the **MVC** (Model–View–Controller) pattern. Generate standard, permanent QR codes from text, URLs, emails, or phone numbers, preview them instantly, and download them as PNG images.
@@ -173,3 +174,7 @@ These QR codes are **static** — the entire piece of content (the URL, email, p
 - Add a logo-overlay option (requires compositing with a library like `sharp`).
 - Persist generated codes to a database if you want a "history" page.
 - Add rate limiting (e.g. `express-rate-limit`) if deploying this publicly.
+=======
+# pclu-qrGenerator
+a permanent qrcode generator, no expiry just qrcode
+>>>>>>> e78bd8e313bf7ac8c6641d2f065773c047dbceba
